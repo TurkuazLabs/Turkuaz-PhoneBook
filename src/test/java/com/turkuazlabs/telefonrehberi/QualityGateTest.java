@@ -129,6 +129,7 @@ public final class QualityGateTest {
 
     private static void testTurkuazThemeIdentity() {
         Object originalDark = UIManager.get("laf.dark");
+        Object originalTurkuaz = UIManager.get("turkuaz.theme");
         try {
             check(ModernThemePalette.brandAccent(false).equals(ModernThemePalette.brandAccent(true)),
                     "Light ve dark logo Turkuaz rengi ayni marka tonunu kullanmiyor.");
@@ -137,7 +138,10 @@ public final class QualityGateTest {
             check(contrastRatio(ModernThemePalette.actionForeground(), ModernThemePalette.actionFill()) >= 4.5d,
                     "Primary buton kontrasti WCAG AA esigini karsilamiyor.");
 
+            UIManager.put("turkuaz.theme", false);
             UIManager.put("laf.dark", false);
+            check(ModernThemePalette.background().equals(new Color(0xF5F5F7)), "Light background pin");
+            check(ModernThemePalette.actionFill().equals(new Color(0x005DB8)), "Light primary pin");
             Color lightDangerHover = ModernThemePalette.dangerHover();
             check(contrastRatio(ModernThemePalette.textPrimary(), ModernThemePalette.background()) >= 7.0d,
                     "Light tema ana metin kontrasti zayif.");
@@ -149,6 +153,9 @@ public final class QualityGateTest {
                     "Light tema hover durumu yuzeyden ayrismiyor.");
 
             UIManager.put("laf.dark", true);
+            check(ModernThemePalette.background().equals(new Color(0x202020)), "Dark background pin");
+            check(ModernThemePalette.actionFill().equals(new Color(0x8EC5FF)), "Dark primary pin");
+            check(ModernThemePalette.actionForeground().equals(new Color(0x101B2A)), "Dark on-primary pin");
             check(contrastRatio(ModernThemePalette.textPrimary(), ModernThemePalette.background()) >= 7.0d,
                     "Dark tema ana metin kontrasti zayif.");
             check(contrastRatio(ModernThemePalette.textSecondary(), ModernThemePalette.surface()) >= 4.5d,
@@ -159,7 +166,20 @@ public final class QualityGateTest {
                     "Danger hover rengi light ve dark temada ayni kalmamali.");
             check(!ModernThemePalette.controlHover().equals(ModernThemePalette.surfaceElevated()),
                     "Dark tema hover durumu yuzeyden ayrismiyor.");
+            UIManager.put("laf.dark", false);
+            UIManager.put("turkuaz.theme", true);
+            check(ModernThemePalette.background().equals(new Color(0xE9FBF9)), "Turkuaz background pin");
+            check(ModernThemePalette.actionFill().equals(new Color(0x0F766E)), "Turkuaz primary pin");
+            check(com.turkuazlabs.telefonrehberi.models.ThemeMode.fromPersistedValue("turkuaz")
+                    == com.turkuazlabs.telefonrehberi.models.ThemeMode.TURKUAZ, "Turkuaz persisted value");
+            check(contrastRatio(ModernThemePalette.actionForeground(), ModernThemePalette.actionFill()) >= 4.5d,
+                    "Turkuaz primary contrast");
         } finally {
+            if (originalTurkuaz == null) {
+                UIManager.getDefaults().remove("turkuaz.theme");
+            } else {
+                UIManager.put("turkuaz.theme", originalTurkuaz);
+            }
             if (originalDark == null) {
                 UIManager.getDefaults().remove("laf.dark");
             } else {

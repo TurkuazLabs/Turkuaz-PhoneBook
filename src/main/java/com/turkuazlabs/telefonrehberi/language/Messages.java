@@ -395,6 +395,7 @@ public final class Messages {
     public static String THEME_DESCRIPTION = t("Acik tema varsayilan gorunumdur. Koyu tema ikincil secenek olarak yalnizca Ayarlar > Gorunum bolumunden degistirilir.", "Light theme is the default. Dark theme can be selected from Settings > Appearance.");
     public static String THEME_LIGHT = t("Acik Tema (Varsayilan)", "Light Theme (Default)");
     public static String THEME_DARK = t("Koyu Tema", "Dark Theme");
+    public static String THEME_TURKUAZ = t("Turkuaz Tema", "Turkuaz Theme");
     public static String COMPACT_MODE_LABEL = t("Kompakt kisi listesi", "Compact contact list");
     public static String AUTO_BACKUP_LABEL = t("Haftalik otomatik yedek", "Weekly automatic backup");
     public static String BACKUP_RETENTION_LABEL = t("Saklanacak yedek sayisi", "Number of backups to keep");
@@ -1141,6 +1142,7 @@ public final class Messages {
         THEME_DESCRIPTION = t("Acik tema varsayilan gorunumdur. Koyu tema ikincil secenek olarak yalnizca Ayarlar > Gorunum bolumunden degistirilir.", "Light theme is the default. Dark theme can be selected from Settings > Appearance.");
         THEME_LIGHT = t("Acik Tema (Varsayilan)", "Light Theme (Default)");
         THEME_DARK = t("Koyu Tema", "Dark Theme");
+        THEME_TURKUAZ = t("Turkuaz Tema", "Turkuaz Theme");
         COMPACT_MODE_LABEL = t("Kompakt kisi listesi", "Compact contact list");
         AUTO_BACKUP_LABEL = t("Haftalik otomatik yedek", "Weekly automatic backup");
         BACKUP_RETENTION_LABEL = t("Saklanacak yedek sayisi", "Number of backups to keep");
