@@ -17,48 +17,75 @@ public final class ModernThemePalette {
     private static final Color BRAND_700 = new Color(8, 105, 96);
     private static final Color BRAND_800 = new Color(7, 88, 81);
 
-    private static final Color LIGHT_BACKGROUND = new Color(244, 247, 249);
-    private static final Color LIGHT_BACKGROUND_ALT = new Color(238, 243, 245);
-    private static final Color LIGHT_SURFACE = new Color(255, 255, 255);
-    private static final Color LIGHT_SURFACE_ELEVATED = new Color(255, 255, 255);
-    private static final Color LIGHT_SURFACE_MUTED = new Color(247, 250, 251);
-    private static final Color LIGHT_BORDER = new Color(216, 226, 230);
-    private static final Color LIGHT_BORDER_STRONG = new Color(197, 209, 214);
-    private static final Color LIGHT_TEXT = new Color(23, 35, 41);
-    private static final Color LIGHT_TEXT_SECONDARY = new Color(95, 114, 123);
-    private static final Color LIGHT_TEXT_MUTED = new Color(132, 149, 157);
-    private static final Color LIGHT_SIDEBAR = new Color(249, 251, 252);
-    private static final Color LIGHT_SIDEBAR_TEXT = new Color(32, 46, 53);
-    private static final Color LIGHT_SIDEBAR_MUTED = new Color(104, 121, 130);
-    private static final Color LIGHT_ACCENT_SOFT = new Color(230, 245, 242);
-    private static final Color LIGHT_SELECTION = new Color(221, 242, 238);
-    private static final Color LIGHT_CONTROL_HOVER = new Color(240, 246, 247);
-    private static final Color LIGHT_CONTROL_PRESSED = new Color(232, 240, 242);
-    private static final Color LIGHT_DISABLED_SURFACE = new Color(241, 245, 246);
+    // Exact palette candidate 2afad1d1d34ce7cd88443aeee9f608d53dad33c0 (DevStandards v3.6.1).
+    private static final Color LIGHT_BACKGROUND = new Color(0xF5F5F7);
+    private static final Color LIGHT_BACKGROUND_ALT = new Color(0xECECEF);
+    private static final Color LIGHT_SURFACE = new Color(0xFFFFFF);
+    private static final Color LIGHT_SURFACE_ELEVATED = new Color(0xFFFFFF);
+    private static final Color LIGHT_SURFACE_MUTED = new Color(0xECECEF);
+    private static final Color LIGHT_BORDER = new Color(0x787880);
+    private static final Color LIGHT_BORDER_STRONG = new Color(0x0055A5);
+    private static final Color LIGHT_TEXT = new Color(0x1D1D1F);
+    private static final Color LIGHT_TEXT_SECONDARY = new Color(0x5B5B60);
+    private static final Color LIGHT_TEXT_MUTED = new Color(0x5B5B60);
+    private static final Color LIGHT_SIDEBAR = new Color(0xFFFFFF);
+    private static final Color LIGHT_SIDEBAR_TEXT = new Color(0x1D1D1F);
+    private static final Color LIGHT_SIDEBAR_MUTED = new Color(0x5B5B60);
+    private static final Color LIGHT_ACCENT_SOFT = new Color(0xECECEF);
+    private static final Color LIGHT_SELECTION = new Color(0xECECEF);
+    private static final Color LIGHT_CONTROL_HOVER = new Color(0xECECEF);
+    private static final Color LIGHT_CONTROL_PRESSED = new Color(0xF5F5F7);
+    private static final Color LIGHT_DISABLED_SURFACE = new Color(0xECECEF);
+    private static final Color LIGHT_PRIMARY = new Color(0x005DB8);
+    private static final Color LIGHT_ON_PRIMARY = new Color(0xFFFFFF);
+    private static final Color LIGHT_ACCENT = new Color(0x0A84FF);
+    private static final Color LIGHT_FOCUS = new Color(0x0055A5);
 
-    private static final Color DARK_BACKGROUND = new Color(16, 23, 27);
-    private static final Color DARK_BACKGROUND_ALT = new Color(20, 31, 36);
-    private static final Color DARK_SURFACE = new Color(24, 37, 43);
-    private static final Color DARK_SURFACE_ELEVATED = new Color(29, 44, 51);
-    private static final Color DARK_SURFACE_MUTED = new Color(20, 32, 38);
-    private static final Color DARK_BORDER = new Color(45, 65, 74);
-    private static final Color DARK_BORDER_STRONG = new Color(59, 86, 96);
-    private static final Color DARK_TEXT = new Color(241, 247, 247);
-    private static final Color DARK_TEXT_SECONDARY = new Color(167, 187, 193);
-    private static final Color DARK_TEXT_MUTED = new Color(120, 144, 153);
-    private static final Color DARK_SIDEBAR = new Color(18, 28, 33);
-    private static final Color DARK_SIDEBAR_TEXT = new Color(235, 244, 245);
-    private static final Color DARK_SIDEBAR_MUTED = new Color(151, 174, 181);
-    private static final Color DARK_ACCENT_SOFT = new Color(23, 61, 58);
-    private static final Color DARK_SELECTION = new Color(29, 73, 68);
-    private static final Color DARK_CONTROL_HOVER = new Color(32, 48, 57);
-    private static final Color DARK_CONTROL_PRESSED = new Color(37, 56, 65);
-    private static final Color DARK_DISABLED_SURFACE = new Color(25, 37, 43);
+    private static final Color DARK_BACKGROUND = new Color(0x202020);
+    private static final Color DARK_BACKGROUND_ALT = new Color(0x383838);
+    private static final Color DARK_SURFACE = new Color(0x2B2B2B);
+    private static final Color DARK_SURFACE_ELEVATED = new Color(0x2B2B2B);
+    private static final Color DARK_SURFACE_MUTED = new Color(0x383838);
+    private static final Color DARK_BORDER = new Color(0x8C8C8C);
+    private static final Color DARK_BORDER_STRONG = new Color(0x9BCBFF);
+    private static final Color DARK_TEXT = new Color(0xF5F5F5);
+    private static final Color DARK_TEXT_SECONDARY = new Color(0xC8C8C8);
+    private static final Color DARK_TEXT_MUTED = new Color(0xC8C8C8);
+    private static final Color DARK_SIDEBAR = new Color(0x2B2B2B);
+    private static final Color DARK_SIDEBAR_TEXT = new Color(0xF5F5F5);
+    private static final Color DARK_SIDEBAR_MUTED = new Color(0xC8C8C8);
+    private static final Color DARK_ACCENT_SOFT = new Color(0x383838);
+    private static final Color DARK_SELECTION = new Color(0x383838);
+    private static final Color DARK_CONTROL_HOVER = new Color(0x383838);
+    private static final Color DARK_CONTROL_PRESSED = new Color(0x202020);
+    private static final Color DARK_DISABLED_SURFACE = new Color(0x383838);
+    private static final Color DARK_PRIMARY = new Color(0x8EC5FF);
+    private static final Color DARK_ON_PRIMARY = new Color(0x101B2A);
+    private static final Color DARK_ACCENT = new Color(0x60CDFF);
+    private static final Color DARK_FOCUS = new Color(0x9BCBFF);
 
-    private static final Color ACTION_FILL = BRAND_600;
-    private static final Color ACTION_HOVER = BRAND_700;
-    private static final Color ACTION_PRESSED = BRAND_800;
-    private static final Color ACTION_FOREGROUND = Color.WHITE;
+    private static final Color TURKUAZ_BACKGROUND = new Color(0xE9FBF9);
+    private static final Color TURKUAZ_BACKGROUND_ALT = new Color(0xCCFBF1);
+    private static final Color TURKUAZ_SURFACE = new Color(0xFFFFFF);
+    private static final Color TURKUAZ_SURFACE_ELEVATED = new Color(0xFFFFFF);
+    private static final Color TURKUAZ_SURFACE_MUTED = new Color(0xCCFBF1);
+    private static final Color TURKUAZ_BORDER = new Color(0x0F766E);
+    private static final Color TURKUAZ_BORDER_STRONG = new Color(0x115E59);
+    private static final Color TURKUAZ_TEXT = new Color(0x115E59);
+    private static final Color TURKUAZ_TEXT_SECONDARY = new Color(0x475569);
+    private static final Color TURKUAZ_TEXT_MUTED = new Color(0x475569);
+    private static final Color TURKUAZ_SIDEBAR = new Color(0xFFFFFF);
+    private static final Color TURKUAZ_SIDEBAR_TEXT = new Color(0x115E59);
+    private static final Color TURKUAZ_SIDEBAR_MUTED = new Color(0x475569);
+    private static final Color TURKUAZ_ACCENT_SOFT = new Color(0xCCFBF1);
+    private static final Color TURKUAZ_SELECTION = new Color(0xCCFBF1);
+    private static final Color TURKUAZ_CONTROL_HOVER = new Color(0xCCFBF1);
+    private static final Color TURKUAZ_CONTROL_PRESSED = new Color(0xE9FBF9);
+    private static final Color TURKUAZ_DISABLED_SURFACE = new Color(0xCCFBF1);
+    private static final Color TURKUAZ_PRIMARY = new Color(0x0F766E);
+    private static final Color TURKUAZ_ON_PRIMARY = new Color(0xFFFFFF);
+    private static final Color TURKUAZ_ACCENT = new Color(0x0D9488);
+    private static final Color TURKUAZ_FOCUS = new Color(0x115E59);
 
     private static final Color LIGHT_DANGER = new Color(190, 45, 54);
     private static final Color LIGHT_DANGER_BORDER = new Color(229, 169, 174);
@@ -94,44 +121,52 @@ public final class ModernThemePalette {
         return UIManager.getBoolean("laf.dark");
     }
 
+    public static boolean isTurkuaz() {
+        return UIManager.getBoolean("turkuaz.theme");
+    }
+
+    private static Color pick(Color light, Color dark, Color turkuaz) {
+        return isTurkuaz() ? turkuaz : isDark() ? dark : light;
+    }
+
     public static Color background() {
-        return isDark() ? DARK_BACKGROUND : LIGHT_BACKGROUND;
+        return pick(LIGHT_BACKGROUND, DARK_BACKGROUND, TURKUAZ_BACKGROUND);
     }
 
     public static Color backgroundAlt() {
-        return isDark() ? DARK_BACKGROUND_ALT : LIGHT_BACKGROUND_ALT;
+        return pick(LIGHT_BACKGROUND_ALT, DARK_BACKGROUND_ALT, TURKUAZ_BACKGROUND_ALT);
     }
 
     public static Color surface() {
-        return isDark() ? DARK_SURFACE : LIGHT_SURFACE;
+        return pick(LIGHT_SURFACE, DARK_SURFACE, TURKUAZ_SURFACE);
     }
 
     public static Color surfaceElevated() {
-        return isDark() ? DARK_SURFACE_ELEVATED : LIGHT_SURFACE_ELEVATED;
+        return pick(LIGHT_SURFACE_ELEVATED, DARK_SURFACE_ELEVATED, TURKUAZ_SURFACE_ELEVATED);
     }
 
     public static Color surfaceMuted() {
-        return isDark() ? DARK_SURFACE_MUTED : LIGHT_SURFACE_MUTED;
+        return pick(LIGHT_SURFACE_MUTED, DARK_SURFACE_MUTED, TURKUAZ_SURFACE_MUTED);
     }
 
     public static Color border() {
-        return isDark() ? DARK_BORDER : LIGHT_BORDER;
+        return pick(LIGHT_BORDER, DARK_BORDER, TURKUAZ_BORDER);
     }
 
     public static Color borderStrong() {
-        return isDark() ? DARK_BORDER_STRONG : LIGHT_BORDER_STRONG;
+        return pick(LIGHT_BORDER_STRONG, DARK_BORDER_STRONG, TURKUAZ_BORDER_STRONG);
     }
 
     public static Color textPrimary() {
-        return isDark() ? DARK_TEXT : LIGHT_TEXT;
+        return pick(LIGHT_TEXT, DARK_TEXT, TURKUAZ_TEXT);
     }
 
     public static Color textSecondary() {
-        return isDark() ? DARK_TEXT_SECONDARY : LIGHT_TEXT_SECONDARY;
+        return pick(LIGHT_TEXT_SECONDARY, DARK_TEXT_SECONDARY, TURKUAZ_TEXT_SECONDARY);
     }
 
     public static Color textMuted() {
-        return isDark() ? DARK_TEXT_MUTED : LIGHT_TEXT_MUTED;
+        return pick(LIGHT_TEXT_MUTED, DARK_TEXT_MUTED, TURKUAZ_TEXT_MUTED);
     }
 
     public static Color avatarColor(String key) {
@@ -141,19 +176,19 @@ public final class ModernThemePalette {
     }
 
     public static Color accent() {
-        return isDark() ? BRAND_400 : BRAND_600;
+        return pick(LIGHT_PRIMARY, DARK_PRIMARY, TURKUAZ_PRIMARY);
     }
 
     public static Color accentStrong() {
-        return isDark() ? BRAND_300 : BRAND_700;
+        return pick(LIGHT_PRIMARY, DARK_PRIMARY, TURKUAZ_PRIMARY);
     }
 
     public static Color accentSoft() {
-        return isDark() ? DARK_ACCENT_SOFT : LIGHT_ACCENT_SOFT;
+        return pick(LIGHT_ACCENT_SOFT, DARK_ACCENT_SOFT, TURKUAZ_ACCENT_SOFT);
     }
 
     public static Color selectionBackground() {
-        return isDark() ? DARK_SELECTION : LIGHT_SELECTION;
+        return pick(LIGHT_SELECTION, DARK_SELECTION, TURKUAZ_SELECTION);
     }
 
     public static Color selectionForeground() {
@@ -161,15 +196,15 @@ public final class ModernThemePalette {
     }
 
     public static Color controlHover() {
-        return isDark() ? DARK_CONTROL_HOVER : LIGHT_CONTROL_HOVER;
+        return pick(LIGHT_CONTROL_HOVER, DARK_CONTROL_HOVER, TURKUAZ_CONTROL_HOVER);
     }
 
     public static Color controlPressed() {
-        return isDark() ? DARK_CONTROL_PRESSED : LIGHT_CONTROL_PRESSED;
+        return pick(LIGHT_CONTROL_PRESSED, DARK_CONTROL_PRESSED, TURKUAZ_CONTROL_PRESSED);
     }
 
     public static Color disabledSurface() {
-        return isDark() ? DARK_DISABLED_SURFACE : LIGHT_DISABLED_SURFACE;
+        return pick(LIGHT_DISABLED_SURFACE, DARK_DISABLED_SURFACE, TURKUAZ_DISABLED_SURFACE);
     }
 
     public static Color disabledText() {
@@ -177,23 +212,23 @@ public final class ModernThemePalette {
     }
 
     public static Color focusRing() {
-        return accent();
+        return pick(LIGHT_FOCUS, DARK_FOCUS, TURKUAZ_FOCUS);
     }
 
     public static Color actionFill() {
-        return ACTION_FILL;
+        return pick(LIGHT_PRIMARY, DARK_PRIMARY, TURKUAZ_PRIMARY);
     }
 
     public static Color actionHover() {
-        return ACTION_HOVER;
+        return pick(LIGHT_FOCUS, DARK_FOCUS, TURKUAZ_FOCUS);
     }
 
     public static Color actionPressed() {
-        return ACTION_PRESSED;
+        return actionHover();
     }
 
     public static Color actionForeground() {
-        return ACTION_FOREGROUND;
+        return pick(LIGHT_ON_PRIMARY, DARK_ON_PRIMARY, TURKUAZ_ON_PRIMARY);
     }
 
     public static Color brandAccent() {
@@ -237,7 +272,7 @@ public final class ModernThemePalette {
     }
 
     public static Color sidebarStart() {
-        return isDark() ? DARK_SIDEBAR : LIGHT_SIDEBAR;
+        return pick(LIGHT_SIDEBAR, DARK_SIDEBAR, TURKUAZ_SIDEBAR);
     }
 
     public static Color sidebarEnd() {
@@ -245,15 +280,15 @@ public final class ModernThemePalette {
     }
 
     public static Color sidebarText() {
-        return isDark() ? DARK_SIDEBAR_TEXT : LIGHT_SIDEBAR_TEXT;
+        return pick(LIGHT_SIDEBAR_TEXT, DARK_SIDEBAR_TEXT, TURKUAZ_SIDEBAR_TEXT);
     }
 
     public static Color sidebarMutedText() {
-        return isDark() ? DARK_SIDEBAR_MUTED : LIGHT_SIDEBAR_MUTED;
+        return pick(LIGHT_SIDEBAR_MUTED, DARK_SIDEBAR_MUTED, TURKUAZ_SIDEBAR_MUTED);
     }
 
     public static Color sidebarHover() {
-        return isDark() ? new Color(48, 196, 180, 18) : new Color(11, 123, 111, 13);
+        return surfaceMuted();
     }
 
     public static Color sidebarActive() {
@@ -269,11 +304,11 @@ public final class ModernThemePalette {
     }
 
     public static Color inputBackground() {
-        return isDark() ? new Color(22, 34, 40) : LIGHT_SURFACE;
+        return surface();
     }
 
     public static Color tableHeaderBackground() {
-        return isDark() ? DARK_SURFACE_MUTED : new Color(241, 245, 247);
+        return surfaceMuted();
     }
 
     public static Color scrollbarThumb() {
@@ -281,7 +316,7 @@ public final class ModernThemePalette {
     }
 
     public static Color scrollbarHoverThumb() {
-        return isDark() ? new Color(82, 111, 121) : new Color(167, 184, 191);
+        return borderStrong();
     }
 
     private ModernThemePalette() {

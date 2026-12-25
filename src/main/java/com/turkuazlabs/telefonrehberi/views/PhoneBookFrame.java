@@ -330,8 +330,16 @@ public final class PhoneBookFrame extends JFrame {
     private final JCheckBox rememberWindowCheckBox = new JCheckBox(Messages.REMEMBER_WINDOW_LABEL);
     private final JCheckBox confirmDeleteCheckBox = new JCheckBox(Messages.CONFIRM_DELETE_LABEL);
     private final JCheckBox reminderNotificationsCheckBox = new JCheckBox(Messages.REMINDER_NOTIFICATIONS_LABEL);
+    private static String themeLabel(ThemeMode mode) {
+        return switch (mode) {
+            case DARK -> Messages.THEME_DARK;
+            case TURKUAZ -> Messages.THEME_TURKUAZ;
+            case LIGHT -> Messages.THEME_LIGHT;
+        };
+    }
+
     private final JComboBox<String> themeCombo = new JComboBox<>(new String[] {
-            Messages.THEME_LIGHT, Messages.THEME_DARK
+            Messages.THEME_LIGHT, Messages.THEME_DARK, Messages.THEME_TURKUAZ
     });
     private final JCheckBox compactModeCheckBox = new JCheckBox(Messages.COMPACT_MODE_LABEL);
     private final JCheckBox autoBackupCheckBox = new JCheckBox(Messages.AUTO_BACKUP_LABEL);
@@ -529,7 +537,8 @@ public final class PhoneBookFrame extends JFrame {
     }
 
     public AppSettings readSettingsInput() {
-        ThemeMode theme = Messages.THEME_DARK.equals(themeCombo.getSelectedItem()) ? ThemeMode.DARK : ThemeMode.LIGHT;
+        ThemeMode theme = Messages.THEME_DARK.equals(themeCombo.getSelectedItem()) ? ThemeMode.DARK :
+                Messages.THEME_TURKUAZ.equals(themeCombo.getSelectedItem()) ? ThemeMode.TURKUAZ : ThemeMode.LIGHT;
         String startupPage = Messages.STARTUP_CONTACTS.equals(startupPageCombo.getSelectedItem())
                 ? UiConfig.PAGE_CONTACTS : UiConfig.PAGE_DASHBOARD;
         return new AppSettings(
@@ -1057,7 +1066,7 @@ public final class PhoneBookFrame extends JFrame {
     }
 
     private void applySettingsState(AppSettings settings) {
-        themeCombo.setSelectedItem(settings.theme() == ThemeMode.DARK ? Messages.THEME_DARK : Messages.THEME_LIGHT);
+        themeCombo.setSelectedItem(themeLabel(settings.theme()));
         languageCombo.setSelectedItem(languageLabel(settings.languageCode()));
         startupPageCombo.setSelectedItem(UiConfig.PAGE_CONTACTS.equals(settings.startupPage())
                 ? Messages.STARTUP_CONTACTS : Messages.STARTUP_DASHBOARD);
@@ -1142,7 +1151,7 @@ public final class PhoneBookFrame extends JFrame {
 
         replaceComboItems(languageCombo, Messages.LANGUAGE_SYSTEM, Messages.LANGUAGE_TURKISH, Messages.LANGUAGE_ENGLISH);
         replaceComboItems(startupPageCombo, Messages.STARTUP_DASHBOARD, Messages.STARTUP_CONTACTS);
-        replaceComboItems(themeCombo, Messages.THEME_LIGHT, Messages.THEME_DARK);
+        replaceComboItems(themeCombo, Messages.THEME_LIGHT, Messages.THEME_DARK, Messages.THEME_TURKUAZ);
         rememberWindowCheckBox.setText(Messages.REMEMBER_WINDOW_LABEL);
         confirmDeleteCheckBox.setText(Messages.CONFIRM_DELETE_LABEL);
         reminderNotificationsCheckBox.setText(Messages.REMINDER_NOTIFICATIONS_LABEL);
@@ -1182,7 +1191,7 @@ public final class PhoneBookFrame extends JFrame {
     }
 
     public void setThemeMode(ThemeMode mode) {
-        themeCombo.setSelectedItem(mode == ThemeMode.DARK ? Messages.THEME_DARK : Messages.THEME_LIGHT);
+        themeCombo.setSelectedItem(themeLabel(mode));
         refreshWindowIcons(mode == ThemeMode.DARK);
     }
 

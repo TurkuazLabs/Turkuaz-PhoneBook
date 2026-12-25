@@ -10,7 +10,8 @@ import java.util.Locale;
 
 public enum ThemeMode {
     LIGHT("light"),
-    DARK("dark");
+    DARK("dark"),
+    TURKUAZ("turkuaz");
 
     private final String persistedValue;
 

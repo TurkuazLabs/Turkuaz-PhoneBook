@@ -30,6 +30,7 @@ public final class FlatLafThemeTool {
             boolean applied = !(result instanceof Boolean booleanResult) || booleanResult;
             if (applied) {
                 UIManager.put("laf.dark", safeMode == ThemeMode.DARK);
+                UIManager.put("turkuaz.theme", safeMode == ThemeMode.TURKUAZ);
                 applyGlobalDefaults();
                 refreshOpenWindows();
                 return true;
@@ -176,6 +177,7 @@ public final class FlatLafThemeTool {
         try {
             UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
             UIManager.put("laf.dark", mode == ThemeMode.DARK);
+            UIManager.put("turkuaz.theme", mode == ThemeMode.TURKUAZ);
             UIManager.put("defaultFont", new Font("Segoe UI", Font.PLAIN, 14));
             applyGlobalDefaults();
             refreshOpenWindows();
