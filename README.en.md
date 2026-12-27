@@ -350,7 +350,7 @@ See [CHANGELOG.md](./CHANGELOG.md) for the full release history.
 
 ## License
 
-This repository is public, but public visibility does **not** automatically make the code open source. Usage, copying, modification and redistribution are governed by [LICENSE](./LICENSE).
+Project-authored source code is licensed under [MPL-2.0](./LICENSE); see [LICENSING.md](./LICENSING.md) for source scope, third-party and branding exclusions.
 
 ## TurkuazLabs
 

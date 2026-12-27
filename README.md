@@ -238,7 +238,7 @@ v2.38.0, v2.37.0 veri guvenligi temelini uluslararasi marka, Turkce/Ingilizce ye
 
 ## Lisans
 
-Repository public olsa da kod otomatik olarak acik kaynak lisansli degildir. Kullanim, kopyalama, degistirme ve dagitim kosullari [LICENSE](./LICENSE) dosyasinda tanimlanir.
+TurkuazLabs'in hak sahibi oldugu proje kaynak kodu [MPL-2.0](./LICENSE) altindadir. Kapsam ve ucuncu taraf/marka sinirlari [LICENSING.md](./LICENSING.md) dosyasindadir.
 
 ## TurkuazLabs
 
